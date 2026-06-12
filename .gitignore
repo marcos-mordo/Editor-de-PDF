@@ -11,4 +11,5 @@ Thumbs.db
 *.tsbuildinfo
 .vscode/
 .idea/
-Para compartir/*.exescripts/test-out.mjs
+Para compartir/*.exe
+scripts/test-out.mjs
